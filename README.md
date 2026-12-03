@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=900&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Bushra+Al-Hamadani+%F0%9F%91%8B;Cyber+Security+Student+%C2%B7+Builder+%C2%B7+Mentor" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=900&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Bushra+Al-Hamadani+%F0%9F%91%8B" alt="Typing intro" />
 
 **Cyber Security (B.S.) at the University of Jordan 🇯🇴 · Software Engineering Student at 42 Amman · Exchange student at Kalamazoo College 🇺🇸**
 
