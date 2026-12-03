@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=900&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Bushra+Al-Hamadani+%F0%9F%91%8B;Cyber+Security+Student+%C2%B7+Builder+%C2%B7+Mentor;I+build+it+from+scratch+to+understand+how+it+works" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=900&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Bushra+Al-Hamadani+%F0%9F%91%8B;Cyber+Security+Student+%C2%B7+Builder+%C2%B7+Mentor" alt="Typing intro" />
 
-**Cyber Security (B.S.) at the University of Jordan 🇯🇴·Software Engineering Student at 42 Amman·Exchange student at Kalamazoo College 🇺🇸**
+**Cyber Security (B.S.) at the University of Jordan 🇯🇴 · Software Engineering Student at 42 Amman · Exchange student at Kalamazoo College 🇺🇸**
 
 </div>
 
@@ -81,17 +81,6 @@ I'm a cybersecurity student who keeps getting pulled toward building things. I s
 - 🐍 Getting deeply fluent in **Python** and problem solving
 - 🔍 Reading and reviewing code with a security mindset
 - 📚 Preparing for a first security or software engineering internship
-
----
-
-## 📈 GitHub stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=bushra-alhamadani&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bushra-alhamadani&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-</div>
 
 ---
 
