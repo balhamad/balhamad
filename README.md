@@ -88,8 +88,8 @@ I'm a cybersecurity student who keeps getting pulled toward building things. I s
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=balhamad&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=balhamad&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=bushra-alhamadani&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bushra-alhamadani&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 </div>
 
